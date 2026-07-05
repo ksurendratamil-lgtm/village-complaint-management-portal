@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register Complaint | VCMP</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#f5f7fa;
+font-family:Arial,sans-serif;
+}
+
+.complaint-section{
+padding:50px 15px;
+}
+
+.complaint-card{
+background:white;
+max-width:850px;
+margin:auto;
+padding:35px;
+border-radius:20px;
+box-shadow:0px 5px 20px rgba(0,0,0,0.15);
+}
+
+.logo{
+font-size:60px;
+}
+
+.title{
+font-weight:bold;
+color:#198754;
+}
+
+.form-control,
+.form-select{
+padding:12px;
+}
+
+.complaint-id{
+background:#e9f7ef;
+padding:15px;
+border-radius:10px;
+font-weight:bold;
+color:#198754;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+🌿 VCMP
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="complaint.html">
+Register Complaint
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="track.html">
+Track Status
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="login.html">
+Login
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="register.html">
+Register
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="admin.html">
+Admin
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- COMPLAINT FORM -->
+
+<section class="complaint-section">
+
+<div class="complaint-card">
+
+<div class="text-center mb-4">
+
+<div class="logo">
+📢
+</div>
+
+<h2 class="title">
+Register New Complaint
+</h2>
+
+<p>
+Submit your village issue and track it in real time.
+</p>
+
+</div>
+
+<div class="complaint-id mb-4">
+
+Complaint ID will be generated automatically after submission.
+
+</div>
+
+<form>
+
+<div class="mb-3">
+
+<label class="form-label">
+Complaint Title
+</label>
+
+<input type="text"
+class="form-control"
+placeholder="Enter Complaint Title"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Complaint Category
+</label>
+
+<select class="form-select" required>
+
+<option value="">
+Select Category
+</option>
+
+<option>
+Road Damage
+</option>
+
+<option>
+Water Supply
+</option>
+
+<option>
+Drainage Issue
+</option>
+
+<option>
+Street Light Problem
+</option>
+
+<option>
+Garbage Collection
+</option>
+
+<option>
+Electricity Issue
+</option>
+
+<option>
+Public Property Damage
+</option>
+
+<option>
+Other
+</option>
+
+</select>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Priority Level
+</label>
+
+<select class="form-select">
+
+<option>
+Low
+</option>
+
+<option>
+Medium
+</option>
+
+<option>
+High
+</option>
+
+<option>
+Emergency
+</option>
+
+</select>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Description
+</label>
+
+<textarea
+class="form-control"
+rows="5"
+placeholder="Describe your complaint"
+required></textarea>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Village Name
+</label>
+
+<input type="text"
+class="form-control"
+placeholder="Enter Village Name">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Location / Area
+</label>
+
+<input type="text"
+class="form-control"
+placeholder="Enter Area">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Contact Number
+</label>
+
+<input type="tel"
+class="form-control"
+placeholder="Enter Mobile Number">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+Upload Evidence Photo
+</label>
+
+<input type="file"
+class="form-control">
+
+</div>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+GPS Location
+</label>
+
+<div class="d-grid">
+
+<button type="button"
+class="btn btn-outline-success">
+
+📍 Get Current Location
+
+</button>
+
+</div>
+
+</div>
+
+<div class="d-grid gap-2">
+
+<button type="submit"
+class="btn btn-success btn-lg">
+
+Submit Complaint
+
+</button>
+
+</div>
+
+</form>
+
+<hr>
+
+<div class="text-center">
+
+<a href="track.html"
+class="btn btn-primary">
+
+Track Existing Complaint
+
+</a>
+
+</div>
+
+<hr>
+
+<div class="text-center">
+
+<a href="index.html"
+class="btn btn-secondary">
+
+← Back to Home
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
